@@ -68,7 +68,6 @@
     "subscriptions-transport-ws": "latest",
     "tailwind-merge": "^2.5.5",
     "tailwindcss-animate": "^1.0.7",
-    "uWebSockets.js": "latest",
     "vaul": "^0.9.6",
     "web-vitals": "latest",
     "ws": "latest",
